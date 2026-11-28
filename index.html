@@ -1,243 +1,630 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Youssef Othman | Portfolio</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-<link rel="stylesheet" href="style.css"
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مؤسسة مشاتل الخرج | المقاولات العامة وتنسيق الحدائق</title>
+  <meta name="description" content="مؤسسة مشاتل الخرج للمقاولات العامة وتنسيق الحدائق في محافظة الخرج: تصميم وتنفيذ الحدائق، المشاتل وتوريد النباتات، شبكات الري، المسطحات الخضراء، والمقاولات العامة.">
+  <meta name="theme-color" content="#14532d">
+  <!-- ضع شعار المؤسسة هنا (اختياري) -->
+  <link rel="icon" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    document.documentElement.classList.add("js");
+    setTimeout(function () { if (!window.__siteReady) document.documentElement.classList.remove("js"); }, 2500);
+  </script>
 </head>
-
 <body>
 
-<!-- NAVBAR -->
+  <!-- ===== أيقونات الموقع (لا تحتاج تعديل) ===== -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 20c0-9 6-15 15-15 0 9-6 15-15 15z"/><path d="M5 20c3-5 6-8 10-10"/></symbol>
+    <symbol id="i-design" viewBox="0 0 24 24"><path d="M3 21l1-4L15.5 5.5l3 3L7 20l-4 1z"/><path d="M13.5 7.5l3 3"/><path d="M14 21h7"/></symbol>
+    <symbol id="i-plant" viewBox="0 0 24 24"><path d="M7 14h10l-1.5 7h-7z"/><path d="M12 14V8"/><path d="M12 9c0-3 2-5 5-5 0 3-2 5-5 5z"/><path d="M12 11c0-2.5-1.8-4-4.5-4 0 2.5 1.8 4 4.5 4z"/></symbol>
+    <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/><path d="M9.5 14.5A2.5 2.5 0 0 0 12 17"/></symbol>
+    <symbol id="i-grass" viewBox="0 0 24 24"><path d="M3 20h18"/><path d="M6 20c0-4-1-7-3-9"/><path d="M10 20c0-6 1-10 3-13"/><path d="M14 20c0-4 1.5-7 4-9"/><path d="M18 20c0-2 .5-4 2-5"/></symbol>
+    <symbol id="i-build" viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M5 21V10l7-5 7 5v11"/><path d="M10 21v-6h4v6"/></symbol>
+    <symbol id="i-cut" viewBox="0 0 24 24"><circle cx="6" cy="18" r="3"/><circle cx="18" cy="18" r="3"/><path d="M8 16L19 4"/><path d="M16 16L5 4"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M3 21l1.7-5A8.5 8.5 0 1 1 8 19.3z"/><path d="M9 10h6M9 13.5h4"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+  </svg>
 
-<header>
-<div class="container">
-<nav>
+  <!-- ===== مؤشر السكرول (ساق نبتة تنمو مع النزول) ===== -->
+  <div class="stem" aria-hidden="true">
+    <span class="stem-fill"></span>
+    <span class="stem-bud"><svg class="i"><use href="#i-leaf"/></svg></span>
+  </div>
+  <div class="topbar" aria-hidden="true"><span></span></div>
 
-<div class="logo">YOUSSEF<span>.</span></div>
+  <!-- ===== الهيدر ===== -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="مشاتل الخرج - الرئيسية">
+        <span class="brand-mark">
+          <svg class="i"><use href="#i-leaf"/></svg>
+          <!-- لو عندك شعار: ضعه باسم logo.png داخل مجلد images وسيظهر تلقائيًا -->
+          <img src="images/logo.png" alt="" onerror="this.remove()">
+        </span>
+        <span class="brand-text">
+          <strong>مشاتل الخرج</strong>
+          <small>للمقاولات العامة وتنسيق الحدائق</small>
+        </span>
+      </a>
 
-<div class="nav-links" id="navLinks">
-<a href="#home">Home</a>
-<a href="#about">About</a>
-<a href="#skills">Skills</a>
-<a href="#projects">Projects</a>
-<a href="#contact">Contact</a>
-</div>
+      <nav class="nav" id="nav" aria-label="القائمة الرئيسية">
+        <a href="#about">من نحن</a>
+        <a href="#services">خدماتنا</a>
+        <a href="#projects">المشاريع</a>
+        <a href="#featured">أشهر المشاريع</a>
+        <a href="#contact">تواصل معنا</a>
+        <a href="#contact" class="btn nav-cta">اطلب معاينة</a>
+      </nav>
 
-<button class="menu-btn" onclick="toggleMenu()">☰</button>
+      <button class="burger" id="burger" aria-label="فتح القائمة" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
 
-</nav>
-</div>
-</header>
+  <main>
 
+    <!-- ===== الواجهة الرئيسية ===== -->
+    <section class="hero" id="home">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <span class="eyebrow" data-reveal>الخرج · منطقة الرياض</span>
+          <h1 data-reveal>
+            نحوّل المساحات
+            <span class="hl">إلى حدائق</span>
+            <span class="nw">تنبض بالحياة</span>
+          </h1>
+          <p class="lead" data-reveal>
+            <strong>مؤسسة مشاتل الخرج للمقاولات العامة وتنسيق الحدائق</strong>
+            مؤسسة سعودية تصمم وتنفذ الحدائق والمسطحات الخضراء، وتورّد النباتات من مشاتلها مباشرة، وتنفذ أعمال المقاولات العامة من الفكرة حتى التسليم.
+          </p>
+          <div class="hero-actions" data-reveal>
+            <a href="#contact" class="btn">اطلب معاينة مجانية
+              <svg class="i"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="#projects" class="btn btn-ghost">شاهد مشاريعنا</a>
+          </div>
 
-<!-- HERO -->
+          <!-- عدّل الأرقام حسب مؤسستك (غيّر قيمة data-count فقط) -->
+          <ul class="stats" data-reveal>
+            <li><b data-count="10" data-suffix="+">0</b><span>سنوات خبرة</span></li>
+            <li><b data-count="250" data-suffix="+">0</b><span>مشروع منفّذ</span></li>
+            <li><b data-count="50" data-suffix="+">0</b><span>صنف نباتي في المشتل</span></li>
+          </ul>
+        </div>
 
-<section class="hero" id="home">
-<div class="container hero-content">
+        <div class="hero-media" data-reveal>
+          <!-- صورة الواجهة: ضعها باسم hero.jpg داخل مجلد images -->
+          <figure class="ph hero-img" data-parallax="0.08">
+            <img src="images/hero.jpg" alt="حديقة من تنفيذ مشاتل الخرج" onerror="this.classList.add('broken')">
+            <figcaption class="ph-note"><svg class="i"><use href="#i-leaf"/></svg>images/hero.jpg</figcaption>
+          </figure>
+          <div class="hero-card">
+            <span class="hero-card-icon"><svg class="i"><use href="#i-plant"/></svg></span>
+            <div>
+              <strong>من الشتلة إلى الحديقة</strong>
+              <small>نزرع ونركّب ونتابع بعد التسليم</small>
+            </div>
+          </div>
+        </div>
+      </div>
 
-<!-- YOUR PERSONAL IMAGE -->
-<img
-class="profile-img"
-src="image/WhatsApp Image 2026-11-03 at 3.23.00 PM.jpeg"
-alt="Youssef Othman"
->
+      <a href="#about" class="scroll-cue" aria-label="انزل للأسفل">
+        <span class="mouse"><span></span></span>
+        <small>انزل لتكتشف</small>
+      </a>
+    </section>
 
-<div class="status">
-<span>●</span> Available for Projects
-</div>
+    <!-- ===== شريط متحرك مع السكرول ===== -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track" id="marquee">
+        <span>تنسيق حدائق</span><i></i><span>مشاتل ونباتات</span><i></i><span>شبكات ري حديثة</span><i></i>
+        <span>عشب طبيعي وصناعي</span><i></i><span>مقاولات عامة</span><i></i><span>صيانة دورية</span><i></i>
+        <span>تنسيق حدائق</span><i></i><span>مشاتل ونباتات</span><i></i><span>شبكات ري حديثة</span><i></i>
+        <span>عشب طبيعي وصناعي</span><i></i><span>مقاولات عامة</span><i></i><span>صيانة دورية</span><i></i>
+      </div>
+    </div>
 
-<h1>I'm <span>Youssef Othman</span></h1>
+    <!-- ===== من نحن ===== -->
+    <section class="section about" id="about">
+      <div class="container about-grid">
+        <div class="about-media" data-reveal>
+          <!-- صورتين: about-1.jpg و about-2.jpg داخل مجلد images -->
+          <figure class="ph about-img about-img-1">
+            <img src="images/about-1.jpg" alt="فريق العمل في الموقع" onerror="this.classList.add('broken')">
+            <figcaption class="ph-note"><svg class="i"><use href="#i-leaf"/></svg>images/about-1.jpg</figcaption>
+          </figure>
+          <figure class="ph about-img about-img-2">
+            <img src="images/about-2.jpg" alt="من داخل المشتل" onerror="this.classList.add('broken')">
+            <figcaption class="ph-note"><svg class="i"><use href="#i-leaf"/></svg>images/about-2.jpg</figcaption>
+          </figure>
+          <div class="about-badge">
+            <b>الخرج</b>
+            <small>مقرّنا ومشاتلنا</small>
+          </div>
+        </div>
 
-<h3>Web Developer & Creative Designer</h3>
+        <div class="about-text">
+          <span class="eyebrow" data-reveal>من نحن</span>
+          <h2 data-reveal>خبرة محلية تعرف أرض الخرج ومناخها</h2>
+          <p data-reveal>
+            مؤسسة مشاتل الخرج للمقاولات العامة وتنسيق الحدائق مؤسسة سعودية مقرها محافظة الخرج. نعمل في تصميم وتنفيذ الحدائق المنزلية والتجارية والمرافق العامة، ونورّد الأشجار والنخيل والشجيرات من مشاتلنا مباشرة، إلى جانب أعمال المقاولات العامة.
+          </p>
+          <p data-reveal>
+            نعرف طبيعة المنطقة جيدًا: صيف حار، وتربة تحتاج معالجة، ومياه لازم تُستخدم بحكمة. لذلك نختار نباتات تتحمل الحرارة، ونصمم شبكات ري موفّرة تحافظ على خضرة المكان طوال السنة.
+          </p>
+          <ul class="checks" data-reveal>
+            <li><svg class="i"><use href="#i-check"/></svg>نباتات من مشاتلنا مباشرة بأسعار منافسة</li>
+            <li><svg class="i"><use href="#i-check"/></svg>فريق متخصص في الزراعة والري والتنفيذ</li>
+            <li><svg class="i"><use href="#i-check"/></svg>التزام بالمواعيد وجدول زمني واضح لكل مشروع</li>
+            <li><svg class="i"><use href="#i-check"/></svg>متابعة وصيانة بعد التسليم</li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
-<p>
-I'm passionate about web development and creating
-modern, clean and professional digital experiences.
-I enjoy turning creative ideas into real projects.
-</p>
+    <!-- ===== خدماتنا ===== -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-reveal>خدماتنا</span>
+          <h2 data-reveal>كل ما تحتاجه مساحتك الخضراء في مكان واحد</h2>
+          <p data-reveal>من التصميم والزراعة إلى الري والإنشاءات والصيانة، نتولى المشروع كاملًا بفريق واحد.</p>
+        </div>
 
-<div class="buttons">
-<a href="#projects" class="btn btn-primary">
-View My Work
-</a>
+        <div class="services-grid">
+          <article class="service" data-reveal>
+            <span class="service-icon"><svg class="i"><use href="#i-design"/></svg></span>
+            <h3>تصميم وتنسيق الحدائق</h3>
+            <p>تصاميم لاندسكيب للفلل والقصور والاستراحات والمرافق العامة، مع مخطط واضح قبل التنفيذ.</p>
+          </article>
+          <article class="service" data-reveal>
+            <span class="service-icon"><svg class="i"><use href="#i-plant"/></svg></span>
+            <h3>المشاتل وتوريد النباتات</h3>
+            <p>أشجار ظل ونخيل وشجيرات مزهرة ونباتات داخلية، مختارة لتتحمل أجواء المنطقة.</p>
+          </article>
+          <article class="service" data-reveal>
+            <span class="service-icon"><svg class="i"><use href="#i-drop"/></svg></span>
+            <h3>شبكات الري الحديثة</h3>
+            <p>ري بالتنقيط ورشاشات ومؤقتات ذكية توفّر استهلاك المياه وتضمن وصولها لكل نبتة.</p>
+          </article>
+          <article class="service" data-reveal>
+            <span class="service-icon"><svg class="i"><use href="#i-grass"/></svg></span>
+            <h3>المسطحات الخضراء</h3>
+            <p>زراعة العشب الطبيعي وتركيب العشب الصناعي للحدائق والملاعب والأسطح.</p>
+          </article>
+          <article class="service" data-reveal>
+            <span class="service-icon"><svg class="i"><use href="#i-build"/></svg></span>
+            <h3>المقاولات العامة</h3>
+            <p>أعمال الإنشاءات والتشطيبات والأسوار والممرات والجلسات الخارجية والمظلات.</p>
+          </article>
+          <article class="service" data-reveal>
+            <span class="service-icon"><svg class="i"><use href="#i-cut"/></svg></span>
+            <h3>الصيانة الدورية</h3>
+            <p>عقود صيانة شهرية وسنوية: قص وتسميد ومكافحة آفات ومتابعة شبكات الري.</p>
+          </article>
+        </div>
+      </div>
+    </section>
 
-<a href="#contact" class="btn btn-outline">
-Contact Me
-</a>
-</div>
+    <!-- ===== مراحل العمل ===== -->
+    <section class="section steps-sec">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-reveal>طريقة عملنا</span>
+          <h2 data-reveal>أربع خطوات من المعاينة إلى التسليم</h2>
+        </div>
+        <ol class="steps" id="steps">
+          <li data-reveal><span class="step-num">١</span><h3>معاينة الموقع</h3><p>نزور الموقع ونقيس المساحة ونفحص التربة ومصدر المياه.</p></li>
+          <li data-reveal><span class="step-num">٢</span><h3>التصميم والتسعير</h3><p>نقدّم تصميمًا مبدئيًا وعرض سعر مفصّل وجدولًا زمنيًا.</p></li>
+          <li data-reveal><span class="step-num">٣</span><h3>التنفيذ</h3><p>نجهّز الأرض ونمد شبكة الري ونزرع وننفذ الأعمال الإنشائية.</p></li>
+          <li data-reveal><span class="step-num">٤</span><h3>التسليم والمتابعة</h3><p>نسلّم المشروع ونتابع نمو النباتات ونقدّم عقود صيانة.</p></li>
+        </ol>
+      </div>
+    </section>
 
-</div>
-</section>
+    <!-- ===== المشاريع ===== -->
+    <!--
+      طريقة إضافة/تعديل مشروع:
+      - انسخ بلوك <article class="project"> كامل والصقه تحت الأخير.
+      - data-start = تاريخ بداية المشروع ، data-end = تاريخ نهاية المشروع (اكتبه بالشكل: سنة-شهر-يوم مثل 2025-03-15)
+      - حالة المشروع (مكتمل / قيد التنفيذ) والمدة ونسبة الإنجاز تُحسب تلقائيًا من التواريخ.
+      - غيّر اسم الصورة واسم المشروع ونوعه والموقع.
+    -->
+    <section class="section projects" id="projects">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-reveal>المشاريع</span>
+          <h2 data-reveal>مشاريعنا بتواريخها</h2>
+          <p data-reveal>كل مشروع بتاريخ بدايته ونهايته ومدة تنفيذه، لتعرف كيف نلتزم بالجدول الزمني.</p>
+        </div>
 
+        <div class="filters" role="tablist" aria-label="تصفية المشاريع" data-reveal>
+          <button class="filter active" data-filter="all" role="tab" aria-selected="true">الكل <span data-count-for="all"></span></button>
+          <button class="filter" data-filter="done" role="tab" aria-selected="false">مكتملة <span data-count-for="done"></span></button>
+          <button class="filter" data-filter="ongoing" role="tab" aria-selected="false">قيد التنفيذ <span data-count-for="ongoing"></span></button>
+        </div>
 
-<!-- ABOUT -->
+        <div class="projects-grid" id="projectsGrid">
 
-<section id="about">
-<div class="container">
+          <!-- مشروع 1 -->
+          <article class="project" data-start="2024-02-04" data-end="2024-06-20" data-reveal>
+            <figure class="ph project-img">
+              <img src="images/project-1.jpg" alt="" onerror="this.classList.add('broken')">
+              <figcaption class="ph-note"><svg class="i"><use href="#i-leaf"/></svg>images/project-1.jpg</figcaption>
+              <span class="status"></span>
+            </figure>
+            <div class="project-body">
+              <span class="project-type">تنسيق حديقة فيلا</span>
+              <h3>اسم المشروع الأول</h3>
+              <p class="project-loc"><svg class="i"><use href="#i-pin"/></svg>الخرج</p>
+              <dl class="dates">
+                <div><dt>بداية المشروع</dt><dd data-f="start">—</dd></div>
+                <div><dt>نهاية المشروع</dt><dd data-f="end">—</dd></div>
+                <div class="full"><dt>مدة التنفيذ</dt><dd data-f="duration">—</dd></div>
+              </dl>
+              <div class="progress"><span></span></div>
+            </div>
+          </article>
 
-<div class="section-title">
-<small>GET TO KNOW ME</small>
-<h2>About <span>Me</span></h2>
-</div>
+          <!-- مشروع 2 -->
+          <article class="project" data-start="2024-09-01" data-end="2025-01-15" data-reveal>
+            <figure class="ph project-img">
+              <img src="images/project-2.jpg" alt="" onerror="this.classList.add('broken')">
+              <figcaption class="ph-note"><svg class="i"><use href="#i-leaf"/></svg>images/project-2.jpg</figcaption>
+              <span class="status"></span>
+            </figure>
+            <div class="project-body">
+              <span class="project-type">شبكة ري ومسطحات خضراء</span>
+              <h3>اسم المشروع الثاني</h3>
+              <p class="project-loc"><svg class="i"><use href="#i-pin"/></svg>الدلم</p>
+              <dl class="dates">
+                <div><dt>بداية المشروع</dt><dd data-f="start">—</dd></div>
+                <div><dt>نهاية المشروع</dt><dd data-f="end">—</dd></div>
+                <div class="full"><dt>مدة التنفيذ</dt><dd data-f="duration">—</dd></div>
+              </dl>
+              <div class="progress"><span></span></div>
+            </div>
+          </article>
 
-<div class="about-box">
-<p>
-My name is Youssef Othman.
-I'm interested in web development and technology.
-I focus on building modern, responsive and user-friendly
-websites using HTML, CSS and JavaScript.
+          <!-- مشروع 3 -->
+          <article class="project" data-start="2025-02-10" data-end="2025-08-30" data-reveal>
+            <figure class="ph project-img">
+              <img src="images/project-3.jpg" alt="" onerror="this.classList.add('broken')">
+              <figcaption class="ph-note"><svg class="i"><use href="#i-leaf"/></svg>images/project-3.jpg</figcaption>
+              <span class="status"></span>
+            </figure>
+            <div class="project-body">
+              <span class="project-type">مقاولات عامة وجلسات خارجية</span>
+              <h3>اسم المشروع الثالث</h3>
+              <p class="project-loc"><svg class="i"><use href="#i-pin"/></svg>الخرج</p>
+              <dl class="dates">
+                <div><dt>بداية المشروع</dt><dd data-f="start">—</dd></div>
+                <div><dt>نهاية المشروع</dt><dd data-f="end">—</dd></div>
+                <div class="full"><dt>مدة التنفيذ</dt><dd data-f="duration">—</dd></div>
+              </dl>
+              <div class="progress"><span></span></div>
+            </div>
+          </article>
 
-I always enjoy learning new skills,
-improving my experience and building creative projects.
-</p>
-</div>
+          <!-- مشروع 4 -->
+          <article class="project" data-start="2025-10-05" data-end="2026-03-25" data-reveal>
+            <figure class="ph project-img">
+              <img src="images/project-4.jpg" alt="" onerror="this.classList.add('broken')">
+              <figcaption class="ph-note"><svg class="i"><use href="#i-leaf"/></svg>images/project-4.jpg</figcaption>
+              <span class="status"></span>
+            </figure>
+            <div class="project-body">
+              <span class="project-type">تشجير مرفق عام</span>
+              <h3>اسم المشروع الرابع</h3>
+              <p class="project-loc"><svg class="i"><use href="#i-pin"/></svg>الرياض</p>
+              <dl class="dates">
+                <div><dt>بداية المشروع</dt><dd data-f="start">—</dd></div>
+                <div><dt>نهاية المشروع</dt><dd data-f="end">—</dd></div>
+                <div class="full"><dt>مدة التنفيذ</dt><dd data-f="duration">—</dd></div>
+              </dl>
+              <div class="progress"><span></span></div>
+            </div>
+          </article>
 
-</div>
-</section>
+          <!-- مشروع 5 -->
+          <article class="project" data-start="2026-07-01" data-end="2027-01-31" data-reveal>
+            <figure class="ph project-img">
+              <img src="images/project-5.jpg" alt="" onerror="this.classList.add('broken')">
+              <figcaption class="ph-note"><svg class="i"><use href="#i-leaf"/></svg>images/project-5.jpg</figcaption>
+              <span class="status"></span>
+            </figure>
+            <div class="project-body">
+              <span class="project-type">تنسيق استراحة</span>
+              <h3>اسم المشروع الخامس</h3>
+              <p class="project-loc"><svg class="i"><use href="#i-pin"/></svg>الخرج</p>
+              <dl class="dates">
+                <div><dt>بداية المشروع</dt><dd data-f="start">—</dd></div>
+                <div><dt>نهاية المشروع</dt><dd data-f="end">—</dd></div>
+                <div class="full"><dt>مدة التنفيذ</dt><dd data-f="duration">—</dd></div>
+              </dl>
+              <div class="progress"><span></span></div>
+            </div>
+          </article>
 
+          <!-- مشروع 6 -->
+          <article class="project" data-start="2026-10-01" data-end="2027-05-15" data-reveal>
+            <figure class="ph project-img">
+              <img src="images/project-6.jpg" alt="" onerror="this.classList.add('broken')">
+              <figcaption class="ph-note"><svg class="i"><use href="#i-leaf"/></svg>images/project-6.jpg</figcaption>
+              <span class="status"></span>
+            </figure>
+            <div class="project-body">
+              <span class="project-type">عشب صناعي وملعب</span>
+              <h3>اسم المشروع السادس</h3>
+              <p class="project-loc"><svg class="i"><use href="#i-pin"/></svg>الخرج</p>
+              <dl class="dates">
+                <div><dt>بداية المشروع</dt><dd data-f="start">—</dd></div>
+                <div><dt>نهاية المشروع</dt><dd data-f="end">—</dd></div>
+                <div class="full"><dt>مدة التنفيذ</dt><dd data-f="duration">—</dd></div>
+              </dl>
+              <div class="progress"><span></span></div>
+            </div>
+          </article>
 
-<!-- SKILLS -->
+        </div>
+      </div>
+    </section>
 
-<section id="skills">
-<div class="container">
+    <!-- ===== أشهر المشاريع (سكرول أفقي مميز) ===== -->
+    <section class="featured" id="featured">
+      <div class="featured-pin">
+        <div class="container featured-head">
+          <div>
+            <span class="eyebrow eyebrow-light">أشهر المشاريع</span>
+            <h2>مشاريع نفخر بها</h2>
+          </div>
+          <p class="featured-hint">
+            <span class="hint-desktop">واصل النزول لاستعراض المشاريع</span>
+            <span class="hint-mobile">اسحب يمين ويسار لاستعراض المشاريع</span>
+            <b id="featuredCount">١ / ٥</b>
+          </p>
+        </div>
 
-<div class="section-title">
-<small>WHAT I DO</small>
-<h2>My <span>Skills</span></h2>
-</div>
+        <div class="featured-viewport">
+          <div class="featured-track" id="featuredTrack">
 
-<div class="skills-grid">
+            <!-- مشروع مميز 1 : غيّر الصورة والاسم والوصف -->
+            <article class="feat">
+              <figure class="ph feat-img">
+                <img src="images/featured-1.jpg" alt="" onerror="this.classList.add('broken')">
+                <figcaption class="ph-note"><svg class="i"><use href="#i-leaf"/></svg>images/featured-1.jpg</figcaption>
+              </figure>
+              <div class="feat-body">
+                <span class="feat-tag">تنسيق حدائق</span>
+                <h3>اسم المشروع المميز الأول</h3>
+                <p>وصف مختصر للمشروع: المساحة، وما تم تنفيذه، وأهم ما يميزه.</p>
+                <span class="feat-loc"><svg class="i"><use href="#i-pin"/></svg>الخرج</span>
+              </div>
+            </article>
 
-<div class="skill">
-<span class="number">01 / DEVELOPMENT</span>
-<h3>HTML</h3>
-<p>
-Building structured and organized web pages
-using modern HTML.
-</p>
-</div>
+            <!-- مشروع مميز 2 -->
+            <article class="feat">
+              <figure class="ph feat-img">
+                <img src="images/featured-2.jpg" alt="" onerror="this.classList.add('broken')">
+                <figcaption class="ph-note"><svg class="i"><use href="#i-leaf"/></svg>images/featured-2.jpg</figcaption>
+              </figure>
+              <div class="feat-body">
+                <span class="feat-tag">مسطحات خضراء</span>
+                <h3>اسم المشروع المميز الثاني</h3>
+                <p>وصف مختصر للمشروع: المساحة، وما تم تنفيذه، وأهم ما يميزه.</p>
+                <span class="feat-loc"><svg class="i"><use href="#i-pin"/></svg>الخرج</span>
+              </div>
+            </article>
 
-<div class="skill">
-<span class="number">02 / DESIGN</span>
-<h3>CSS</h3>
-<p>
-Creating modern layouts, responsive designs
-and beautiful visual experiences.
-</p>
-</div>
+            <!-- مشروع مميز 3 -->
+            <article class="feat">
+              <figure class="ph feat-img">
+                <img src="images/featured-3.jpg" alt="" onerror="this.classList.add('broken')">
+                <figcaption class="ph-note"><svg class="i"><use href="#i-leaf"/></svg>images/featured-3.jpg</figcaption>
+              </figure>
+              <div class="feat-body">
+                <span class="feat-tag">مقاولات عامة</span>
+                <h3>اسم المشروع المميز الثالث</h3>
+                <p>وصف مختصر للمشروع: المساحة، وما تم تنفيذه، وأهم ما يميزه.</p>
+                <span class="feat-loc"><svg class="i"><use href="#i-pin"/></svg>الدلم</span>
+              </div>
+            </article>
 
-<div class="skill">
-<span class="number">03 / PROGRAMMING</span>
-<h3>JavaScript</h3>
-<p>
-Adding interactive features and dynamic
-functionality to websites.
-</p>
-</div>
+            <!-- مشروع مميز 4 -->
+            <article class="feat">
+              <figure class="ph feat-img">
+                <img src="images/featured-4.jpg" alt="" onerror="this.classList.add('broken')">
+                <figcaption class="ph-note"><svg class="i"><use href="#i-leaf"/></svg>images/featured-4.jpg</figcaption>
+              </figure>
+              <div class="feat-body">
+                <span class="feat-tag">شبكات ري</span>
+                <h3>اسم المشروع المميز الرابع</h3>
+                <p>وصف مختصر للمشروع: المساحة، وما تم تنفيذه، وأهم ما يميزه.</p>
+                <span class="feat-loc"><svg class="i"><use href="#i-pin"/></svg>الرياض</span>
+              </div>
+            </article>
 
-</div>
-</div>
-</section>
+            <!-- مشروع مميز 5 -->
+            <article class="feat">
+              <figure class="ph feat-img">
+                <img src="images/featured-5.jpg" alt="" onerror="this.classList.add('broken')">
+                <figcaption class="ph-note"><svg class="i"><use href="#i-leaf"/></svg>images/featured-5.jpg</figcaption>
+              </figure>
+              <div class="feat-body">
+                <span class="feat-tag">تشجير</span>
+                <h3>اسم المشروع المميز الخامس</h3>
+                <p>وصف مختصر للمشروع: المساحة، وما تم تنفيذه، وأهم ما يميزه.</p>
+                <span class="feat-loc"><svg class="i"><use href="#i-pin"/></svg>الخرج</span>
+              </div>
+            </article>
 
+          </div>
+        </div>
 
-<!-- PROJECTS -->
+        <div class="container">
+          <div class="featured-bar"><span id="featuredBar"></span></div>
+        </div>
+      </div>
+    </section>
 
-<section id="projects">
-<div class="container">
+    <!-- ===== دعوة للتواصل ===== -->
+    <section class="cta">
+      <div class="container cta-inner" data-reveal>
+        <div>
+          <h2>عندك مساحة وتبغاها خضراء؟</h2>
+          <p>كلّمنا اليوم ونرتب لك زيارة معاينة للموقع بدون أي التزام.</p>
+        </div>
+        <a href="#contact" class="btn btn-white">احجز معاينة
+          <svg class="i"><use href="#i-arrow"/></svg>
+        </a>
+      </div>
+    </section>
 
-<div class="section-title">
-<small>MY WORK</small>
-<h2>Featured <span>Project</span></h2>
-</div>
+    <!-- ===== تواصل معنا ===== -->
+    <!-- رقم الجوال والإيميل يتم تعديلهم من أعلى ملف script.js (مكان واحد فقط) -->
+    <section class="section contact" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="eyebrow" data-reveal>تواصل معنا</span>
+          <h2 data-reveal>يسعدنا نسمع منك</h2>
+          <p data-reveal>للاستفسار أو طلب عرض سعر أو حجز معاينة، تواصل معنا بالطريقة اللي تناسبك.</p>
 
-<div class="project-card">
+          <ul class="contact-list" data-reveal>
+            <li>
+              <span class="c-icon"><svg class="i"><use href="#i-phone"/></svg></span>
+              <div><small>اتصل بنا</small><a data-phone href="#" dir="ltr">05X XXX XXXX</a></div>
+            </li>
+            <li>
+              <span class="c-icon"><svg class="i"><use href="#i-chat"/></svg></span>
+              <div><small>واتساب</small><a data-whatsapp href="#" target="_blank" rel="noopener" dir="ltr">05X XXX XXXX</a></div>
+            </li>
+            <li>
+              <span class="c-icon"><svg class="i"><use href="#i-mail"/></svg></span>
+              <div><small>البريد الإلكتروني</small><a data-email href="#">info@example.com</a></div>
+            </li>
+            <li>
+              <span class="c-icon"><svg class="i"><use href="#i-pin"/></svg></span>
+              <div><small>العنوان</small><span>محافظة الخرج، منطقة الرياض، المملكة العربية السعودية</span></div>
+            </li>
+            <li>
+              <span class="c-icon"><svg class="i"><use href="#i-clock"/></svg></span>
+              <div><small>أوقات العمل</small><span>السبت – الخميس: ٨ صباحًا – ١٠ مساءً</span></div>
+            </li>
+          </ul>
+        </div>
 
-<!-- PROJECT IMAGE -->
-<img
-class="project-image"
-src="image/logo.1.jpeg"
-alt="GAME.VEX Project"
->
+        <form class="contact-form" id="contactForm" novalidate data-reveal>
+          <h3>أرسل لنا طلبك</h3>
+          <div class="field">
+            <label for="f-name">الاسم</label>
+            <input id="f-name" name="name" type="text" placeholder="اسمك الكريم" required>
+          </div>
+          <div class="field">
+            <label for="f-phone">رقم الجوال</label>
+            <input id="f-phone" name="phone" type="tel" inputmode="tel" placeholder="05XXXXXXXX" dir="ltr" required>
+          </div>
+          <div class="field">
+            <label for="f-service">الخدمة المطلوبة</label>
+            <select id="f-service" name="service">
+              <option>تصميم وتنسيق حديقة</option>
+              <option>توريد نباتات وأشجار</option>
+              <option>شبكة ري</option>
+              <option>عشب طبيعي أو صناعي</option>
+              <option>مقاولات عامة</option>
+              <option>عقد صيانة</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-msg">تفاصيل الطلب</label>
+            <textarea id="f-msg" name="message" rows="4" placeholder="مثال: حديقة فيلا مساحتها ٣٠٠ م² في الخرج"></textarea>
+          </div>
+          <button type="submit" class="btn btn-block">
+            <svg class="i"><use href="#i-chat"/></svg>
+            أرسل الطلب عبر واتساب
+          </button>
+          <p class="form-note" id="formNote">عند الضغط على الزر يفتح واتساب ورسالتك جاهزة للإرسال.</p>
+        </form>
+      </div>
 
-<div class="project-info">
+      <!-- الخريطة: غيّر كلمة Al+Kharj لعنوانك بالتحديد أو ضع رابط التضمين من خرائط جوجل -->
+      <div class="container">
+        <div class="map" data-reveal>
+          <iframe title="موقع المؤسسة على الخريطة" src="https://www.google.com/maps?q=Al+Kharj,+Saudi+Arabia&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
 
-<small>01 / MY PROJECT</small>
+  </main>
 
-<h3>GAME.VEX</h3>
+  <!-- ===== الفوتر ===== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand brand-light">
+          <span class="brand-mark"><svg class="i"><use href="#i-leaf"/></svg><img src="images/logo.png" alt="" onerror="this.remove()"></span>
+          <span class="brand-text"><strong>مشاتل الخرج</strong><small>للمقاولات العامة وتنسيق الحدائق</small></span>
+        </a>
+        <p>نصمم ونزرع وننفذ مساحات خضراء تدوم، بخبرة محلية في محافظة الخرج ومنطقة الرياض.</p>
+        <!-- اكتب رقم السجل التجاري -->
+        <p class="cr">السجل التجاري: ٠٠٠٠٠٠٠٠٠٠</p>
+      </div>
+      <div>
+        <h4>روابط سريعة</h4>
+        <ul>
+          <li><a href="#about">من نحن</a></li>
+          <li><a href="#services">خدماتنا</a></li>
+          <li><a href="#projects">المشاريع</a></li>
+          <li><a href="#featured">أشهر المشاريع</a></li>
+          <li><a href="#contact">تواصل معنا</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>خدماتنا</h4>
+        <ul>
+          <li>تنسيق الحدائق</li>
+          <li>المشاتل وتوريد النباتات</li>
+          <li>شبكات الري</li>
+          <li>المقاولات العامة</li>
+        </ul>
+      </div>
+      <div>
+        <h4>تواصل</h4>
+        <ul>
+          <li><a data-phone href="#" dir="ltr">05X XXX XXXX</a></li>
+          <li><a data-email href="#">info@example.com</a></li>
+          <li>الخرج، المملكة العربية السعودية</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <small>© <span id="year">2026</span> مؤسسة مشاتل الخرج للمقاولات العامة وتنسيق الحدائق. جميع الحقوق محفوظة.</small>
+    </div>
+  </footer>
 
-<p>
-A modern gaming store project featuring
-a clean interface, game categories,
-search functionality and a shopping cart.
-Designed with a focus on user experience
-and modern web technologies.
-</p>
-vc x
-<a
-href="https://ismaniso.github.io/portfolio/"
-target="_blank"
-class="project-link"
->
-Visit Website ↗
-</a>
+  <!-- زر واتساب العائم -->
+  <a class="wa-float" data-whatsapp href="#" target="_blank" rel="noopener" aria-label="تواصل عبر واتساب">
+    <svg class="i"><use href="#i-chat"/></svg>
+  </a>
+  <!-- زر الرجوع لأعلى -->
+  <button class="to-top" id="toTop" aria-label="الرجوع لأعلى الصفحة">
+    <svg class="i"><use href="#i-arrow"/></svg>
+  </button>
 
-</div>
-</div>
-
-</div>
-</section>
-
-
-<!-- CONTACT -->
-
-<section id="contact">
-<div class="container">
-
-<div class="contact-box">
-
-<h2>Let's Work Together.</h2>
-
-<p>
-Have an idea or a project?
-Feel free to contact me.
-</p>
-
-<a
-href="https://wa.me/201033002607"
-target="_blank"
-class="btn btn-primary"
->
-Contact Me on WhatsApp
-</a>
-
-<a href="tel:01033002607" class="contact-number">
-01033002607
-</a>
-
-</div>
-
-</div>
-</section>
-
-
-<!-- FOOTER -->
-
-<footer>
-<div class="container">
-<p>
-© 2026 <span>Youssef Othman</span>.
-All Rights Reserved.
-</p>
-</div>
-</footer>
-
-
-<script src="1.js"></script>
-
+  <script src="script.js"></script>
 </body>
 </html>
