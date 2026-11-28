@@ -1,15 +1,10 @@
-/* =========================================================
-   مؤسسة مشاتل الخرج - ملف البرمجة
-   ========================================================= */
 
-/* ===== بيانات التواصل: عدّلها هنا فقط وهتتغير في كل الموقع ===== */
 const CONFIG = {
   phone: "05X XXX XXXX",      // رقم الجوال كما تحب يظهر للزوار، مثال: "050 123 4567"
   whatsapp: "9665XXXXXXXX",   // رقم واتساب بالصيغة الدولية بدون + وبدون الصفر، مثال: "966501234567"
   email: "info@example.com",  // البريد الإلكتروني
 };
 
-/* ===== من هنا وتحت مش محتاج تعدّل حاجة ===== */
 window.__siteReady = true;
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -17,7 +12,6 @@ const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
 const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 const ar = (n) => Number(n).toLocaleString("ar-SA");
 
-/* ---------- تعبئة بيانات التواصل ---------- */
 $$("[data-phone]").forEach((a) => {
   a.textContent = CONFIG.phone;
   a.href = "tel:" + CONFIG.phone.replace(/[^\d+]/g, "");
